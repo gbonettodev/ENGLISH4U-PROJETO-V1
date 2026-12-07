@@ -1,0 +1,12 @@
+# Dependencies
+**/node_modules/
+
+# Local secrets and environment overrides
+**/.env
+**/.env.*
+!**/.env.example
+
+# Generated web and Expo files
+**/dist/
+**/web-build/
+**/.expo/
